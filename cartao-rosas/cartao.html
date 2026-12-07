@@ -80,17 +80,17 @@ body { display: flex; flex-direction: column; align-items: center; justify-conte
 .txt { position: absolute; top: 3mm; bottom: 3mm; left: 94mm; right: 11mm;
   display: flex; flex-direction: column; justify-content: center; padding-bottom: 6mm; }
 .kicker { display: flex; align-items: center; gap: 3mm; font-family: 'Cormorant Garamond'; font-weight: 500;
-  font-size: 7.5pt; letter-spacing: .5em; margin-bottom: 1mm; }
+  font-size: 10pt; font-weight: 600; letter-spacing: .4em; margin-bottom: 1mm; }
 .kicker::after { content: ''; width: 14mm; height: .2mm; background: currentColor; opacity: .6; }
 h1 { font-family: 'Pinyon Script'; font-weight: 400; font-size: 32pt; line-height: 1.05; margin: 0 0 3.5mm -1mm; white-space: nowrap; }
-.poem p { font-family: 'Cormorant Garamond'; font-style: italic; font-size: 10.2pt; line-height: 1.4; }
+.poem p { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 500; font-size: 10.6pt; line-height: 1.4; color: #2e2022; }
 .poem p + p { margin-top: 2.4mm; }
 .poem em { font-style: normal; font-weight: 600; letter-spacing: .03em; }
 .sign { display: flex; align-items: center; gap: 3mm; margin-top: 4.5mm; }
-.sign .line { width: 10mm; height: .2mm; background: currentColor; opacity: .6; }
-.fa { font-family: 'Cormorant Garamond'; font-weight: 600; font-size: 7.6pt; letter-spacing: .4em; text-transform: uppercase; }
-.credit { position: absolute; right: 8mm; bottom: 6.5mm; font-family: 'Cormorant Garamond'; font-size: 5.5pt;
-  letter-spacing: .25em; text-transform: uppercase; opacity: .55; }
+.sign .line { width: 8mm; height: .2mm; background: currentColor; opacity: .6; }
+.fa { font-family: 'Cormorant Garamond'; font-weight: 700; font-size: 9.6pt; letter-spacing: .28em; text-transform: uppercase; }
+.credit { position: absolute; right: 8mm; bottom: 6.5mm; font-family: 'Cormorant Garamond'; font-size: 7.5pt; font-weight: 600;
+  letter-spacing: .2em; text-transform: uppercase; opacity: .9; }
 
 /* Noite — vinho, moldura em arco dourada */
 .noite .bg { background: radial-gradient(ellipse 80% 90% at 25% 50%, #4a1220 0%, #2a0810 55%, #1a050a 100%); }
@@ -107,7 +107,7 @@ h1 { font-family: 'Pinyon Script'; font-weight: 400; font-size: 32pt; line-heigh
 .marfim .frame { background: #fffefb; padding: 2.6mm; box-shadow: 0 .6mm 2.5mm rgba(80,40,30,.18), 0 0 0 .2mm #e6d3c6; }
 .marfim .photo { box-shadow: 0 0 0 .2mm #b98a8f; }
 .marfim .txt { color: #3b2a2c; }
-.marfim .kicker, .marfim .fa, .marfim .credit { color: #a0626b; }
+.marfim .kicker, .marfim .fa { color: #7d1f31; } .marfim .credit { color: #8a5a60; }
 .marfim h1, .marfim .poem em { color: #7d1f31; }
 .marfim .sign .line { background: #a0626b; }
 
